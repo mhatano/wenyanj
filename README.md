@@ -49,6 +49,7 @@ Windows PowerShell では `.\wenyanj.ps1`、コマンドプロンプトでは `w
 
 # 4. トランスパイル → バイトコードコンパイル → JVM 上で即座に実行
 .\wenyanj.ps1 run examples\問天地.wyj
+.\wenyanj.ps1 run examples\費氏數列.wyj
 .\wenyanj.ps1 run examples\形狀與契約.wyj
 .\wenyanj.ps1 run examples\泛型與高階術.wyj
 ```

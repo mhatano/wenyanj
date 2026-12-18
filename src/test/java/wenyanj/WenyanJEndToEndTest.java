@@ -213,6 +213,13 @@ class WenyanJEndToEndTest {
     void helloExampleFileRuns(@TempDir Path tempDir) throws Exception {
         String code = Files.readString(Path.of("examples/問天地.wyj"), StandardCharsets.UTF_8);
         String out = compileAndRun(code, "問天地測試", tempDir);
-        assertEquals("問天地好在。\n費氏數列前十項：0, 1, 1, 2, 3, 5, 8, 13, 21, 34\n", out);
+        assertEquals("問天地好在。\n", out);
+    }
+
+    @Test
+    void fibonacciExampleFileRuns(@TempDir Path tempDir) throws Exception {
+        String code = Files.readString(Path.of("examples/費氏數列.wyj"), StandardCharsets.UTF_8);
+        String out = compileAndRun(code, "費氏數列測試", tempDir);
+        assertEquals("費氏數列前十項：0, 1, 1, 2, 3, 5, 8, 13, 21, 34\n", out);
     }
 }
